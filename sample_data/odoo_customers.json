@@ -1,0 +1,98 @@
+[
+  {
+    "id": "C-1001",
+    "company": "Al Rashid Trading Co.",
+    "contact_name": "Faisal Al Rashid",
+    "phone": "+966501234567",
+    "email": "faisal@alrashidtrading.sa",
+    "vat_number": "300012345600003",
+    "stage": "Customer",
+    "industry": "Wholesale Trading",
+    "city": "Riyadh",
+    "account_manager": "Lina Hassan"
+  },
+  {
+    "id": "C-1002",
+    "company": "Jeddah Fresh Foods",
+    "contact_name": "Mona Al Zahrani",
+    "phone": "+966502345678",
+    "email": "mona@jeddahfresh.sa",
+    "vat_number": "300023456700003",
+    "stage": "Customer",
+    "industry": "Food & Beverage",
+    "city": "Jeddah",
+    "account_manager": "Omar Saleh"
+  },
+  {
+    "id": "C-1003",
+    "company": "Najd Construction Supplies",
+    "contact_name": "Khalid bin Saud",
+    "phone": "+966503456789",
+    "email": "khalid@najdsupplies.sa",
+    "vat_number": "300034567800003",
+    "stage": "Customer",
+    "industry": "Construction Materials",
+    "city": "Riyadh",
+    "account_manager": "Lina Hassan"
+  },
+  {
+    "id": "C-1004",
+    "company": "Dammam Auto Parts Est.",
+    "contact_name": "Yousef Al Qahtani",
+    "phone": "+966504567890",
+    "email": "yousef@dammamautoparts.sa",
+    "vat_number": "300045678900003",
+    "stage": "Customer",
+    "industry": "Automotive Retail",
+    "city": "Dammam",
+    "account_manager": "Omar Saleh"
+  },
+  {
+    "id": "C-1005",
+    "company": "Tabuk Logistics Partners",
+    "contact_name": "Sara Al Mutairi",
+    "phone": "+966505678901",
+    "email": "sara@tabuklogistics.sa",
+    "vat_number": "300056789000003",
+    "stage": "Customer",
+    "industry": "Logistics",
+    "city": "Tabuk",
+    "account_manager": "Lina Hassan"
+  },
+  {
+    "id": "C-1006",
+    "company": "Madinah Medical Supplies",
+    "contact_name": "Abdullah Al Harbi",
+    "phone": "+966506789012",
+    "email": "abdullah@madinahmedical.sa",
+    "vat_number": "300067890100003",
+    "stage": "Customer",
+    "industry": "Medical Equipment",
+    "city": "Madinah",
+    "account_manager": "Omar Saleh"
+  },
+  {
+    "id": "C-1007",
+    "company": "Khobar Digital Solutions",
+    "contact_name": "Nora Al Dosari",
+    "phone": "+966507890123",
+    "email": "nora@khobardigital.sa",
+    "vat_number": "300078901200003",
+    "stage": "Customer",
+    "industry": "IT Services",
+    "city": "Khobar",
+    "account_manager": "Lina Hassan"
+  },
+  {
+    "id": "C-1008",
+    "company": "Abha Textiles Group",
+    "contact_name": "Mohammed Al Shahrani",
+    "phone": "+966508901234",
+    "email": "mohammed@abhatextiles.sa",
+    "vat_number": "300089012300003",
+    "stage": "Customer",
+    "industry": "Textiles Manufacturing",
+    "city": "Abha",
+    "account_manager": "Omar Saleh"
+  }
+]

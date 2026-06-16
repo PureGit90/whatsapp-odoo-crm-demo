@@ -1,0 +1,44 @@
+[
+  {
+    "id": "M-001",
+    "phone": "+966509112233",
+    "sender_name": "Tariq Al Ghamdi",
+    "timestamp": "2026-06-14 09:12",
+    "text": "Salam, ana ashoof you guys do Odoo implementation. We are a trading company with 15 staff, currently using Excel for everything. Can you send pricing for full ERP setup with accounting module?"
+  },
+  {
+    "id": "M-002",
+    "phone": "+966501234567",
+    "sender_name": "Faisal Al Rashid",
+    "timestamp": "2026-06-14 11:40",
+    "text": "Hi, the invoice you sent last week (INV-2291) has wrong VAT amount. It shows 15% but should be calculated on the discounted price not the original. Please check and resend, my accountant is asking."
+  },
+  {
+    "id": "M-003",
+    "phone": "+966502345678",
+    "sender_name": "Mona Al Zahrani",
+    "timestamp": "2026-06-14 14:05",
+    "text": "Confirming we submitted the Q2 VAT documents you requested yesterday. Uploaded to the shared folder, please confirm receipt."
+  },
+  {
+    "id": "M-004",
+    "phone": "+966503456789",
+    "sender_name": "Khalid bin Saud",
+    "timestamp": "2026-06-14 16:22",
+    "text": "Marhaba, what time does your Riyadh office close today? Also is Lina available tomorrow morning for a call about our Zakat filing?"
+  },
+  {
+    "id": "M-005",
+    "phone": "+966509445566",
+    "sender_name": "Reem Al Otaibi",
+    "timestamp": "2026-06-15 08:50",
+    "text": "Good morning, I run a small clinic (3 branches) and need help with bookkeeping plus monthly financial reports. Someone recommended you. Do you work with healthcare businesses and what's your minimum contract size?"
+  },
+  {
+    "id": "M-006",
+    "phone": "+966504567890",
+    "sender_name": "Yousef Al Qahtani",
+    "timestamp": "2026-06-15 10:15",
+    "text": "Login to the Odoo portal is not working since this morning, keeps saying session expired. We need it urgently to issue a sales invoice for a client waiting at our office right now."
+  }
+]
